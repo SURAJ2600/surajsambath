@@ -8,7 +8,7 @@ export const profile = {
   phone: '+91 94465 23374',
   github: 'https://github.com/SURAJ2600',
   linkedin: 'https://linkedin.com/in/surajsambath',
-  resume: 'https://drive.google.com/uc?export=download&id=1T4yPFUjSs8GnruRjivYJPCCXiaD9Qw9G',
+  resume: 'https://drive.google.com/file/d/1PIXA0MzkMlsAHsszOZrjJboTD9fuVT6n/view?usp=sharing',
   summary:
     'Senior Android engineer with 10 years of Kotlin and Java. I led the mobile platform team at Mindvalley, owning media playback, performance and release infrastructure for apps with millions of users. Now building Vibrantly, an AI health app, across mobile, web and backend.',
 }
