@@ -141,6 +141,7 @@ export const projects: Project[] = [
     name: 'Vibrantly',
     tagline:
       'AI health app — food logging, blood work analysis and LLM chat. Built conversational onboarding, subscriptions and top-up credits across mobile, web and backend.',
+    url: 'https://play.google.com/store/apps/details?id=group.envisioning.vibrantly',
     tags: ['React Native', 'LLM', 'Adapty', 'Cloud Run'],
   },
   {
