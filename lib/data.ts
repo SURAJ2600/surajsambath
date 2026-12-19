@@ -188,3 +188,59 @@ export const certifications = [
   { name: 'Certified Professional Android Developer', issuer: 'MindOrks', year: '2020' },
   { name: 'Android Developer Nanodegree Scholar', issuer: 'Google / Udacity', year: '2017' },
 ]
+
+export type Recommendation = {
+  name: string
+  title: string
+  relationship: string
+  date: string
+  paragraphs: string[]
+}
+
+// Copied from LinkedIn → Recommendations → Received.
+// "[Suraj]" marks an editor's change inside a quote (original said "Suraj S Nair").
+export const recommendations: Recommendation[] = [
+  {
+    name: 'Maail Rasheed',
+    title: 'Head of Core Engineering at Mindvalley',
+    relationship: 'Managed Suraj directly',
+    date: 'December 2026',
+    paragraphs: [
+      "I've worked with Suraj since 2020 and I've seen him grow in his role as an Android developer to someone who was able to lead the Android team on the Platform side. With the pivot in Mindvalley from Android to Mobile Engineer and to Full Stack Engineer Suraj was up and running in just a few days; he's able to pick up any language and think about the Architecture and everything as whole before he delivers. Would very much recommend Suraj in any role he chose to go forward in.",
+    ],
+  },
+  {
+    name: 'Sayed Mahmudul Alam',
+    title: 'Experienced iOS Engineer · 9+ years in iOS',
+    relationship: 'Senior to Suraj, did not manage directly',
+    date: 'November 2023',
+    paragraphs: [
+      "I've had the privilege of working closely with [Suraj] for the past 4 years at Mindvalley, and it's been an absolute pleasure. I can't speak highly enough about his skills, work ethic, and the great vibes he brings to the team.",
+      'Suraj is hands down one of the most talented Android developers I\'ve ever collaborated with. His expertise runs deep, making him our go-to guy for tackling tough challenges and delivering top-notch solutions. He takes ownership of projects with precision and efficiency, consistently showcasing a strong sense of responsibility.',
+      "What makes Suraj stand out isn't just his technical know-how but also his hunger for learning. In the fast-paced world of mobile development, he's always ahead of the curve, diving into new technologies with enthusiasm. This not only elevates his own skills but also adds tremendous value to our entire development team.",
+      "Beyond his professional duties, Suraj is a gem of a person to work with. His friendly and gentle personality creates a positive and collaborative work environment. Whether we're facing tight deadlines or tricky technical issues, Suraj approaches challenges with a calm and composed attitude that promotes teamwork and effective problem-solving.",
+      "I wholeheartedly wish Suraj continued success in his career. He's an integral part of our team, and I'm confident he'll continue to shine wherever he goes.",
+    ],
+  },
+  {
+    name: 'Wilberforce Uwadiegwu',
+    title: 'Senior Mobile Engineer · Android, React Native, Go',
+    relationship: 'Worked with Suraj on different teams',
+    date: 'July 2026',
+    paragraphs: [
+      'Suraj is one of the strongest Android engineers I have collaborated with. He combines deep technical skill with excellent communication, making him incredibly easy to work with.',
+      'What stands out most is the quality of his contributions. During our migration to Jetpack Compose, Suraj built out the design system components that the rest of the Android team relied on. They were well-documented, intuitive to use, and removed a significant amount of friction from the migration. His work on that foundation was a major reason we delivered the migration ahead of schedule.',
+      'As part of the platform team, Suraj also consistently keeps the codebase healthy by staying on top of dependency updates, supporting the latest Android releases, and managing our CI/CD pipelines with no issues whatsoever. It is the kind of work that rarely gets the spotlight, but it is precisely what allows the product team to move fast and meet our delivery expectations.',
+      'Beyond code, Suraj is the kind of teammate every engineer wants on their team. He gives constructive, thoughtful feedback in PR reviews, responds quickly on Slack and GitHub, and is genuinely receptive to feedback himself. He would be an invaluable addition to any team.',
+    ],
+  },
+  {
+    name: 'Belal Khaled',
+    title: 'Product and Technology Operations Lead at Mindvalley',
+    relationship: 'Worked with Suraj on the same team',
+    date: 'December 2026',
+    paragraphs: [
+      'I worked with Suraj at Mindvalley on mobile reliability. Honestly one of the people I could rely on when a crash incident needed an owner. He looked into the cause, helped determine the severity of the incident, and made sure it was resolved and closed. He built valuable automations, supported release process and provide helpful insights on the dashboards we use to track Android performance. Suraj is practical, friendly and easy to work with, and he takes ownership when something needs fixing. Any mobile team would be lucky to have him.',
+    ],
+  },
+]

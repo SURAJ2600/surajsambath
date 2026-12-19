@@ -7,7 +7,7 @@ export function Contact() {
   return (
     <section id="contact" className="mx-auto max-w-6xl px-6 py-24">
       <Reveal>
-        <SectionHeader index="05" title="Contact" subtitle="Let&rsquo;s talk." />
+        <SectionHeader index="06" title="Contact" subtitle="Let&rsquo;s talk." />
       </Reveal>
 
       <Reveal delay={100}>
