@@ -1,4 +1,4 @@
-import { ArrowRight, Download, Github, Linkedin, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowRight, Download, Github, Linkedin, Mail, MapPin } from 'lucide-react'
 import { profile, stats } from '@/lib/data'
 import { PhoneShowcase } from './PhoneShowcase'
 
@@ -71,13 +71,6 @@ export function Hero() {
               <MapPin className="h-4 w-4" />
               {profile.location} · working in Kuala Lumpur
             </span>
-            <a
-              href={`tel:${profile.phone.replace(/\s/g, '')}`}
-              className="inline-flex items-center gap-2 transition-colors hover:text-ink"
-            >
-              <Phone className="h-4 w-4" />
-              {profile.phone}
-            </a>
             <a
               href={profile.github}
               target="_blank"

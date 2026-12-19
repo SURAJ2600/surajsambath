@@ -5,7 +5,6 @@ export const profile = {
   locationNote: 'Working in Kuala Lumpur, Malaysia with Mindvalley for the last 4 years',
   url: 'https://surajsambath.com/',
   email: 'surajsambathkumar@gmail.com',
-  phone: '+91 94465 23374',
   github: 'https://github.com/SURAJ2600',
   linkedin: 'https://linkedin.com/in/surajsambath',
   resume: 'https://drive.google.com/file/d/1KvicNZYo1NKmSWenF35lx25El7Ge9iLW/view?usp=sharing',
