@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/resume",
+      "destination": "https://drive.google.com/file/d/1YMPb6tjFwHP3srC9jvA4rBtmMRnOMjiu/view?usp=drive_link",
+      "permanent": false
+    },
+    {
+      "source": "/resume/",
+      "destination": "https://drive.google.com/file/d/1YMPb6tjFwHP3srC9jvA4rBtmMRnOMjiu/view?usp=drive_link",
+      "permanent": false
+    }
+  ]
+}

@@ -14,7 +14,23 @@ const jetbrains = JetBrains_Mono({
   display: 'swap',
 })
 
-const siteUrl = 'https://suraj2600.github.io/surajsambath/'
+const siteUrl = 'https://surajsambath.com/'
+
+// Structured data: a "Person" card that Google and AI tools can read.
+const personJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Suraj Sambath Kumar',
+  jobTitle: 'Senior Android Engineer',
+  url: siteUrl,
+  image: `${siteUrl}profile.jpg`,
+  address: { '@type': 'PostalAddress', addressRegion: 'Kerala', addressCountry: 'IN' },
+  knowsAbout: ['Android', 'Kotlin', 'Jetpack Compose', 'ExoPlayer / Media3', 'Mobile performance', 'Next.js'],
+  sameAs: [
+    'https://github.com/SURAJ2600',
+    'https://linkedin.com/in/surajsambath',
+  ],
+}
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -22,6 +38,9 @@ export const metadata: Metadata = {
   description:
     'Senior Android engineer with 10 years of Kotlin. Led the mobile platform team at Mindvalley: media playback, 99.6% crash-free sessions, 30% faster cold start.',
   authors: [{ name: 'Suraj Sambath Kumar' }],
+  // Canonical: tells Google the "main" address, since the same site also lives on
+  // github.io and vercel.app. Avoids being treated as duplicate content.
+  alternates: { canonical: '/' },
   openGraph: {
     title: 'Suraj Sambath Kumar — Senior Android Engineer',
     description:
@@ -36,7 +55,13 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} ${jetbrains.variable}`}>
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   )
 }

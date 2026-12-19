@@ -1,0 +1,18 @@
+# Suraj Sambath Kumar
+
+> Senior Android Engineer with 10 years of Kotlin and Java, based in Kerala, India. Led the mobile platform team at Mindvalley, owning media playback (ExoPlayer / Media3), performance and release infrastructure for apps with millions of users.
+
+## Highlights
+
+- Lifted crash-free sessions from 97% to 99.6%
+- Cut app cold-start time by 30% with Baseline Profiles
+- Shipped apps with 5M+ downloads (Mindvalley, Falabella, Entri)
+- Built Vibrantly, an AI health app, across mobile, web and backend
+- Skills: Kotlin, Jetpack Compose, Coroutines, Media3, Clean Architecture, MVVM, Kotlin Multiplatform, React Native, Next.js, CI/CD (Bitrise, GitHub Actions)
+
+## Links
+
+- [Portfolio](https://surajsambath.com/): experience, projects and skills
+- [Resume](https://surajsambath.com/resume): latest resume (PDF)
+- [LinkedIn](https://linkedin.com/in/surajsambath)
+- [GitHub](https://github.com/SURAJ2600)
